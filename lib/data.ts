@@ -274,6 +274,8 @@ export const posts: Post[] = [
 			'There is a light bulb inside a room and 4 switches outside. One switch turns the light bulb on. , one of which will turn the light bulb on. You can toggle any of the switches which all start in off-state, find the switch that controls the light bulb by only entering the room once.',
 			'## Coin Pile',
 			'You\'re blindfolded with 1000 coins. 980 are tails up, and 20 are heads up. You can flip coins but can\'nt feel a difference between heads and tails. Can you split the coins into two piles that have the same number of heads?',
+			'## Wise Men',
+			'There are 50 wise men held captive. Every minute, one person is called in into a room that contains a glass cup initially faced up. They have the option of flipping it. When I wise men is sure that everyone has entered the room at least once, he can call it out and they all escape, if he\'s wrong they all die. THey can communicate beforehand to device a strategy, but cannot communicate once it starts. How can they escape?'
 		],
 	},
 	{
